@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hollywood Barbershop — Where Stars Are Made</title>
+    <meta name="description"
+        content="Hollywood Barbershop — Precision cuts, luxury grooming, and red-carpet style for discerning gentlemen. Est. 2008, Hollywood CA." />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Raleway:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ── TOP INFO BAR ──────────────────────────────────── -->
+    <div class="top-bar" role="complementary">
+        <div class="tb-inner">
+            <div class="tb-left">
+                <div class="tb-item">
+                    <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M2 4h16v1.5l-8 5-8-5V4zm0 3l8 5 8-5V16H2V7z" />
+                    </svg>
+                    info@hollywoodbarbershop.com
+                </div>
+                <div class="tb-item">
+                    <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path
+                            d="M6.6 3.4c-.4-1-1.5-1.4-2.4-.9L2.8 3.4C1.7 4 1.3 5.4 2 6.4 4.5 10.2 9.8 15.5 13.6 18c1 .7 2.4.3 3-1l.9-1.4c.5-.9.1-2-.9-2.4l-2.2-.9c-.8-.3-1.7 0-2.2.7l-.5.7C10.2 13 7 9.8 6.3 8.3l.7-.5c.7-.5 1-1.4.7-2.2l-.9-2.2z" />
+                    </svg>
+                    (323) 555-0187
+                </div>
+                <div class="tb-item">
+                    <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path
+                            d="M10 2a6 6 0 0 1 6 6c0 4-6 10-6 10S4 12 4 8a6 6 0 0 1 6-6zm0 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4z" />
+                    </svg>
+                    6801 Hollywood Blvd, Hollywood, CA 90028
+                </div>
+            </div>
+            <div class="tb-socials" aria-label="Social media links">
+                <a href="#" aria-label="Instagram">In</a>
+                <a href="#" aria-label="Facebook">Fb</a>
+                <a href="#" aria-label="TikTok">Tk</a>
+                <a href="#" aria-label="YouTube">Yt</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── NAVIGATION ────────────────────────────────────── -->
+    <nav role="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+
+            <a href="#" class="logo" aria-label="Hollywood Barbershop home">
+                <div class="logo-star" aria-hidden="true"></div>
+                <div class="logo-text">
+                    Hollywood
+                    <span>Barbershop</span>
+                </div>
+            </a>
+
+            <ul class="nav-links" role="list">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#booking">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="nav-phone" aria-label="Contact phone number">
+                    Have Questions?
+                    <strong>(323) 555-0187</strong>
+                </div>
+                <a href="#booking" class="btn-book" role="button">Book a Cut</a>
+                <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
+        <a href="#">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#booking">Book Now</a>
+    </div>
+
+    <!-- ── HERO ──────────────────────────────────────────── -->
+    <section class="hero" id="home" aria-label="Hero banner">
+
+        <!-- Left Panel: Copy -->
+        <div class="hero-left">
+            <p class="hero-eyebrow">Est. 2008 &nbsp;&middot;&nbsp; Hollywood, CA</p>
+            <h1>
+                Where
+                <em>Stars</em>
+                <span class="line-red">Are Made</span>
+            </h1>
+            <p class="hero-sub">
+                Precision cuts and luxury grooming for those who demand the absolute best.
+                Step off the red carpet and into the chair.
+            </p>
+            <div class="hero-btns">
+                <a href="#booking" class="btn-primary" role="button">&#9658;&nbsp; Book Your Appointment</a>
+                <a href="#services" class="btn-outline" role="button">View Services</a>
+            </div>
+            <div class="hero-score" aria-label="Customer rating: 4.9 out of 5, over 2400 reviews">
+                <div class="score-num">4.9</div>
+                <div class="score-detail">
+                    <span class="score-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="score-label">2,400+ Reviews</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Panel: Animated Barber Pole -->
+        <div class="hero-right" aria-hidden="true">
+            <div class="star-bg">
+                <div class="star-dot" style="width:3px;height:3px;top:12%;left:20%;--d:2.1s;animation-delay:0s"></div>
+                <div class="star-dot" style="width:4px;height:4px;top:25%;left:72%;--d:3.2s;animation-delay:.4s"></div>
+                <div class="star-dot" style="width:2px;height:2px;top:40%;left:35%;--d:2.8s;animation-delay:.8s"></div>
+                <div class="star-dot" style="width:5px;height:5px;top:60%;left:80%;--d:1.9s;animation-delay:.2s"></div>
+                <div class="star-dot" style="width:3px;height:3px;top:75%;left:15%;--d:3.5s;animation-delay:.6s"></div>
+                <div class="star-dot" style="width:2px;height:2px;top:85%;left:55%;--d:2.4s;animation-delay:1s"></div>
+                <div class="star-dot" style="width:4px;height:4px;top:50%;left:48%;--d:2.9s;animation-delay:.3s"></div>
+                <div class="star-dot" style="width:3px;height:3px;top:18%;left:60%;--d:2.6s;animation-delay:.7s"></div>
+                <div class="star-dot" style="width:2px;height:2px;top:65%;left:30%;--d:3.1s;animation-delay:1.2s"></div>
+            </div>
+            <div class="pole-wrap">
+                <div class="pole-cap top"></div>
+                <div class="pole">
+                    <div class="pole-stripe"></div>
+                    <div class="pole-stripe"></div>
+                    <div class="pole-stripe"></div>
+                    <div class="pole-stripe"></div>
+                    <div class="pole-stripe"></div>
+                </div>
+                <div class="pole-cap bottom"></div>
+            </div>
+            <div class="hero-right-label">Hollywood &nbsp;&middot;&nbsp; Barbershop &nbsp;&middot;&nbsp; Est 2008</div>
+        </div>
+
+    </section>
+
+    <!-- ── CRIMSON RIBBON ─────────────────────────────────── -->
+    <div class="ribbon" role="complementary" aria-label="Highlights">
+        <div class="ribbon-inner">
+            <div class="ribbon-item">&#9733; Award-Winning Barbers</div>
+            <div class="ribbon-dot" aria-hidden="true"></div>
+            <div class="ribbon-item">&#9733; Celebrity Clientele</div>
+            <div class="ribbon-dot" aria-hidden="true"></div>
+            <div class="ribbon-item">&#9733; Premium Products Only</div>
+            <div class="ribbon-dot" aria-hidden="true"></div>
+            <div class="ribbon-item">&#9733; Same-Day Booking Available</div>
+            <div class="ribbon-dot" aria-hidden="true"></div>
+            <div class="ribbon-item">&#9733; Walk-ins Welcome</div>
+        </div>
+    </div>
+
+    <!-- ── STATS BAR ──────────────────────────────────────── -->
+    <div class="stats-bar" aria-label="Key statistics">
+        <div class="stats-inner">
+            <div class="stat reveal">
+                <div class="stat-num">15+</div>
+                <div class="stat-label">Years of Excellence</div>
+            </div>
+            <div class="stat reveal">
+                <div class="stat-num">12K+</div>
+                <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat reveal">
+                <div class="stat-num">8</div>
+                <div class="stat-label">Master Barbers</div>
+            </div>
+            <div class="stat reveal">
+                <div class="stat-num">100+</div>
+                <div class="stat-label">Celebrity Clients</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── SERVICES ───────────────────────────────────────── -->
+    <section class="services" id="services" aria-labelledby="services-title">
+        <div class="section-inner">
+            <p class="section-label reveal">&#9998; Our Services</p>
+            <h2 class="section-title reveal" id="services-title">Red Carpet <em>Treatments</em></h2>
+            <div class="gold-bar reveal" aria-hidden="true"></div>
+            <p class="section-desc reveal">
+                From the sharp edge of a fade to the smooth finish of a hot towel shave —
+                we craft looks that turn heads and stop the room.
+            </p>
+
+            <div class="services-grid" role="list">
+
+                <article class="service-card reveal" role="listitem">
+                    <div class="svc-icon" aria-hidden="true">✂</div>
+                    <h3 class="svc-name">Signature Cut</h3>
+                    <p class="svc-desc-text">Precision haircut tailored to your face shape, lifestyle, and the image you
+                        want the world to see.</p>
+                    <div class="svc-price">$65 <span>/ session</span></div>
+                </article>
+
+                <article class="service-card reveal" role="listitem">
+                    <div class="svc-icon" aria-hidden="true">&#9646;</div>
+                    <h3 class="svc-name">Royal Shave</h3>
+                    <p class="svc-desc-text">Hot towel, premium lather, straight razor — the full ceremony. Walk out
+                        feeling like A-list royalty.</p>
+                    <div class="svc-price">$55 <span>/ session</span></div>
+                </article>
+
+                <article class="service-card reveal" role="listitem">
+                    <div class="svc-icon" aria-hidden="true">&#9733;</div>
+                    <h3 class="svc-name">VIP Package</h3>
+                    <p class="svc-desc-text">Cut + Shave + Scalp Massage + Grooming Consultation. The full red-carpet
+                        treatment, start to finish.</p>
+                    <div class="svc-price">$110 <span>/ session</span></div>
+                </article>
+
+                <article class="service-card reveal" role="listitem">
+                    <div class="svc-icon" aria-hidden="true">&#9672;</div>
+                    <h3 class="svc-name">Fade Master</h3>
+                    <p class="svc-desc-text">Flawless skin, low, mid, or high fades crafted with absolute precision by
+                        our certified master barbers.</p>
+                    <div class="svc-price">$70 <span>/ session</span></div>
+                </article>
+
+                <article class="service-card reveal" role="listitem">
+                    <div class="svc-icon" aria-hidden="true">&#9678;</div>
+                    <h3 class="svc-name">Color &amp; Tint</h3>
+                    <p class="svc-desc-text">Subtle highlights, bold statements, or grey blending — custom color work
+                        worthy of the spotlight.</p>
+                    <div class="svc-price">$85 <span>/ session</span></div>
+                </article>
+
+                <article class="service-card reveal" role="listitem">
+                    <div class="svc-icon" aria-hidden="true">&#9675;</div>
+                    <h3 class="svc-name">Scalp Ritual</h3>
+                    <p class="svc-desc-text">A deep conditioning scalp treatment with hot oil massage. Relaxation meets
+                        results in under an hour.</p>
+                    <div class="svc-price">$45 <span>/ session</span></div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── ABOUT ───────────────────────────────────────────── -->
+    <section class="about" id="about" aria-labelledby="about-title">
+        <div class="section-inner">
+            <div class="about-grid">
+
+                <div class="about-visual" aria-hidden="true">
+                    <div class="about-box">&#9986;</div>
+                    <div class="about-badge" role="img" aria-label="15 years of excellence">
+                        <span class="badge-yr">15</span>
+                        <span class="badge-lbl">Years of<br>Excellence</span>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <p class="section-label reveal">&#9679; Our Story</p>
+                    <h2 class="section-title reveal" id="about-title">Born on <em>The Boulevard</em></h2>
+                    <div class="gold-bar reveal" aria-hidden="true"></div>
+                    <p class="section-desc reveal">
+                        Since 2008, Hollywood Barbershop has been the go-to destination for
+                        entertainers, executives, and anyone who believes looking their best
+                        is non-negotiable. Our studio sits two blocks from the Walk of Fame —
+                        and our work speaks just as loud.
+                    </p>
+                    <div class="about-feats reveal" role="list">
+                        <div class="feat" role="listitem">
+                            <span class="feat-icon" aria-hidden="true">&#9733;</span>
+                            Award-Winning Team
+                        </div>
+                        <div class="feat" role="listitem">
+                            <span class="feat-icon" aria-hidden="true">&#9733;</span>
+                            Celebrity Clientele
+                        </div>
+                        <div class="feat" role="listitem">
+                            <span class="feat-icon" aria-hidden="true">&#9733;</span>
+                            Premium Products
+                        </div>
+                        <div class="feat" role="listitem">
+                            <span class="feat-icon" aria-hidden="true">&#9733;</span>
+                            Same-Day Booking
+                        </div>
+                    </div>
+                    <a href="#booking" class="btn-primary reveal" role="button">Meet the Team</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── GALLERY ────────────────────────────────────────── -->
+    <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-inner">
+            <p class="section-label reveal">&#9676; Gallery</p>
+            <h2 class="section-title reveal" id="gallery-title">The <em>Portfolio</em></h2>
+            <div class="gold-bar reveal" aria-hidden="true"></div>
+            <div class="gallery-grid reveal" role="list" aria-label="Work gallery">
+                <div class="gallery-item featured" role="listitem" tabindex="0" aria-label="Featured — Signature Fade">
+                    <div class="gal-thumb lg" aria-hidden="true">&#9986;</div>
+                    <div class="gal-overlay"><span class="gal-tag">Signature Fade</span></div>
+                </div>
+                <div class="gallery-item" role="listitem" tabindex="0" aria-label="Classic Taper">
+                    <div class="gal-thumb" aria-hidden="true">✂</div>
+                    <div class="gal-overlay"><span class="gal-tag">Classic Taper</span></div>
+                </div>
+                <div class="gallery-item" role="listitem" tabindex="0" aria-label="Beard Sculpt">
+                    <div class="gal-thumb" aria-hidden="true">&#9646;</div>
+                    <div class="gal-overlay"><span class="gal-tag">Beard Sculpt</span></div>
+                </div>
+                <div class="gallery-item" role="listitem" tabindex="0" aria-label="VIP Suite">
+                    <div class="gal-thumb" aria-hidden="true">&#9733;</div>
+                    <div class="gal-overlay"><span class="gal-tag">VIP Suite</span></div>
+                </div>
+                <div class="gallery-item" role="listitem" tabindex="0" aria-label="Pompadour">
+                    <div class="gal-thumb" aria-hidden="true">&#9672;</div>
+                    <div class="gal-overlay"><span class="gal-tag">Pompadour</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ───────────────────────────────────── -->
+    <section class="testimonials" id="testimonials" aria-labelledby="reviews-title">
+        <div class="section-inner">
+            <div class="test-header">
+                <div>
+                    <p class="section-label reveal">&#9672; Client Reviews</p>
+                    <h2 class="section-title reveal" id="reviews-title">What They're <em>Saying</em></h2>
+                    <div class="gold-bar reveal" aria-hidden="true"></div>
+                </div>
+                <div class="test-rating reveal" aria-label="Overall rating: 4.9 out of 5">
+                    <div class="rating-big">4.9</div>
+                    <div class="rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <div class="rating-count">2,400+ Google Reviews</div>
+                </div>
+            </div>
+            <div class="test-grid" role="list">
+
+                <article class="test-card reveal" role="listitem">
+                    <div class="test-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="test-text">"Walked in for a touch-up before a premiere — walked out looking like I owned
+                        the red carpet. These guys are the real deal."</p>
+                    <div class="test-author">
+                        <div class="test-avatar" aria-hidden="true">JM</div>
+                        <div>
+                            <div class="test-name">James M.</div>
+                            <div class="test-role">Film Producer</div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="test-card reveal" role="listitem">
+                    <div class="test-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="test-text">"The VIP package is worth every penny. Scalp massage, hot towel, immaculate
+                        fade. I come every two weeks without fail."</p>
+                    <div class="test-author">
+                        <div class="test-avatar" aria-hidden="true">DL</div>
+                        <div>
+                            <div class="test-name">Devon L.</div>
+                            <div class="test-role">Music Executive</div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="test-card reveal" role="listitem">
+                    <div class="test-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="test-text">"The atmosphere alone is worth it — feels like being groomed backstage at the
+                        Oscars. Best barbershop in LA, period."</p>
+                    <div class="test-author">
+                        <div class="test-avatar" aria-hidden="true">RT</div>
+                        <div>
+                            <div class="test-name">Rafael T.</div>
+                            <div class="test-role">Actor</div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── BOOKING CTA ────────────────────────────────────── -->
+    <section class="booking-cta" id="booking" aria-labelledby="booking-title">
+        <div class="section-inner cta-inner">
+            <p class="section-label" style="justify-content: center;">&#9733; Reservations</p>
+            <h2 class="section-title" id="booking-title">Ready for <em>Your Close-Up?</em></h2>
+            <div class="gold-bar" style="margin: 0 auto 26px;" aria-hidden="true"></div>
+            <p class="section-desc" style="margin: 0 auto 40px; text-align: center;">
+                Appointments available 7 days a week. Walk-ins welcome — but booking ahead
+                guarantees your preferred barber and time slot.
+            </p>
+            <div class="cta-btns">
+                <a href="tel:+13235550187" class="btn-primary" role="button">&#9742;&nbsp; (323) 555-0187</a>
+                <a href="mailto:info@hollywoodbarbershop.com" class="btn-outline" role="button">Book Online</a>
+            </div>
+            <div class="cta-hours" role="list" aria-label="Business hours">
+                <div class="cta-hour" role="listitem">
+                    <strong>Mon &ndash; Fri</strong>
+                    9:00 AM &ndash; 8:00 PM
+                </div>
+                <div class="cta-hour" role="listitem">
+                    <strong>Saturday</strong>
+                    8:00 AM &ndash; 9:00 PM
+                </div>
+                <div class="cta-hour" role="listitem">
+                    <strong>Sunday</strong>
+                    10:00 AM &ndash; 6:00 PM
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ─────────────────────────────────────────── -->
+    <footer role="contentinfo">
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+                <div class="footer-logo">Hollywood <span>Barbershop</span></div>
+                <p>Where legends get their edges. Serving Hollywood's finest since 2008 — because greatness deserves a
+                    great cut.</p>
+                <div class="footer-socials" aria-label="Follow us">
+                    <a href="#" aria-label="Instagram">In</a>
+                    <a href="#" aria-label="Facebook">Fb</a>
+                    <a href="#" aria-label="TikTok">Tk</a>
+                    <a href="#" aria-label="YouTube">Yt</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul role="list">
+                    <li><a href="#services">Signature Cut</a></li>
+                    <li><a href="#services">Royal Shave</a></li>
+                    <li><a href="#services">Fade Master</a></li>
+                    <li><a href="#services">VIP Package</a></li>
+                    <li><a href="#services">Color &amp; Tint</a></li>
+                    <li><a href="#services">Scalp Ritual</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul role="list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul role="list">
+                    <li>6801 Hollywood Blvd</li>
+                    <li>Hollywood, CA 90028</li>
+                    <li class="gold-link" style="margin-top: 8px;"><a href="tel:+13235550187">(323) 555-0187</a></li>
+                    <li class="gold-link"><a href="mailto:info@hollywoodbarbershop.com">info@hollywoodbarbershop.com</a>
+                    </li>
+                    <li style="margin-top: 8px; color: var(--gold);">Mon&ndash;Fri: 9am&ndash;8pm</li>
+                    <li style="color: var(--gold);">Sat: 8am&ndash;9pm</li>
+                    <li style="color: var(--gold);">Sun: 10am&ndash;6pm</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 <span class="gold-link">Hollywood Barbershop</span>. All rights reserved.</p>
+            <p>Privacy Policy &nbsp;&middot;&nbsp; Terms of Service</p>
+        </div>
+    </footer>
+
+    <!-- ── SCRIPTS ────────────────────────────────────────── -->
+    <script>
+        /* ── Mobile menu ── */
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileClose = document.getElementById('mobileClose');
+
+        hamburger.addEventListener('click', () => {
+            mobileMenu.classList.add('open');
+            hamburger.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden';
+        });
+
+        const closeMobileMenu = () => {
+            mobileMenu.classList.remove('open');
+            hamburger.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        };
+
+        mobileClose.addEventListener('click', closeMobileMenu);
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        /* ── Scroll reveal ── */
+        const reveals = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const siblings = Array.from(
+                        entry.target.parentElement.querySelectorAll('.reveal')
+                    );
+                    const idx = siblings.indexOf(entry.target);
+                    setTimeout(() => entry.target.classList.add('visible'), idx * 80);
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        reveals.forEach(el => revealObserver.observe(el));
+
+        /* ── Active nav on scroll ── */
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-links a');
+
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach(link => {
+                        link.classList.toggle(
+                            'active',
+                            link.getAttribute('href') === `#${entry.target.id}`
+                        );
+                    });
+                }
+            });
+        }, { threshold: 0.4 });
+
+        sections.forEach(sec => sectionObserver.observe(sec));
+    </script>
+
+</body>
+
+</html>
